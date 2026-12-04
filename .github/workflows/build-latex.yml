@@ -30,6 +30,7 @@ jobs:
           - 1_Artifact
           - 2_Artifact
           - 3_Artifact
+          - SupervisorFeedback
     steps:
       - name: Check out repository
         uses: actions/checkout@v4

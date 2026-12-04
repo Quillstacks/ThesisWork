@@ -76,7 +76,7 @@ latexmk -c
 
 ## Continuous integration
 
-Every PR runs a LaTeX syntax check on all six documents (`pdflatex
+Every PR runs a LaTeX syntax check on all seven documents (`pdflatex
 -draftmode`, no bibtex, no PDF output). The PR cannot merge until the
 check is green. This catches undefined macros, missing packages, and
 brace mismatches without the overhead of a full build.
