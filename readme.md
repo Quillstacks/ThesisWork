@@ -7,6 +7,7 @@
 - Artifact One: Literature Research and Problem Statement
 - Artifact Two: Thesis Overview and Proof of Concept
 - Artifact Three: Getting Submission ready with Guidelines and Checklists
+- SupervisorFeedback: One-pager the company supervisor fills in after submission and sends directly to the DHBW supervisor
 
 To be done:
 - ThesisRoadmap: This shows the steps, milestones, and organizational elements of your thesis journey

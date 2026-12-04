@@ -1,0 +1,86 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Company Supervisor Feedback -- one pager
+% Author: Dr.-Ing. Mark Schutera
+% Based on Tufte-style layout
+%
+% Workflow:
+%   1. The student hands this page to the company supervisor at kick-off.
+%   2. The company supervisor fills it in after the thesis is submitted.
+%   3. The company supervisor sends it directly to the DHBW supervisor.
+\makeindex
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\documentclass{../sharedAssets/tufte}
+
+\title{Company Supervisor Feedback}
+\author[\defaultauthor]{\defaultauthor}
+\publisher[\defaultpublisher]{\defaultpublisher}
+
+\loadoptionalfonts
+
+\usepackage{enumitem}
+\usepackage{array}
+\usepackage{amssymb}
+
+\newcommand{\field}[1]{\makebox[#1]{\hrulefill}}
+\newcommand{\boxes}{$\square$\;$\square$\;$\square$\;$\square$\;$\square$}
+\newcommand{\lines}[1]{\par\vspace{0.2em}\foreach{#1}}
+\newcommand{\foreach}[1]{\ifnum#1>0 \noindent\field{\linewidth}\par\vspace{0.4em}\expandafter\foreach\expandafter{\number\numexpr#1-1\relax}\fi}
+
+\begin{document}
+\thispagestyle{empty}
+\setlength{\parindent}{0pt}
+
+\section*{Company Supervisor Feedback}
+
+\marginnote{\newthought{For the student:} hand this page to your company supervisor at the kick-off meeting. It applies to Projektarbeiten and to the Bachelor thesis alike.}
+
+\marginnote[1.5em]{\newthought{For the company supervisor:} please fill this in once the work is submitted and send it \emph{directly} to the DHBW supervisor, not via the student. It takes five minutes. It does not affect the grade. It tells us how valuable the work was for you and what to change in the next cohort.}
+
+\newthought{Title of the work:} \hrulefill\par\vspace{0.6em}
+Type: $\square$~Projektarbeit I\quad $\square$~Projektarbeit II\quad $\square$~Bachelor thesis\par\vspace{0.6em}
+Student: \hrulefill\quad Company: \hrulefill\par\vspace{0.6em}
+Company supervisor: \hrulefill\quad Writing period: \hrulefill\par\vspace{0.6em}
+Send to: \texttt{schutera@dhbw-ravensburg.de}
+
+\vspace{0.8em}
+\newthought{Please rate} from 1 (not at all) to 5 (fully).
+\marginnote{The five boxes read left to right as 1\,2\,3\,4\,5.}
+
+\begin{tabular}{@{}p{0.76\linewidth}l@{}}
+Value of the results for the company & \boxes \\[0.5em]
+Relevance of the research question for the company & \boxes \\[0.5em]
+Technical depth and quality of the solution & \boxes \\[0.5em]
+Independence: the student drove the work & \boxes \\[0.5em]
+Scientific approach: clear question, honest evaluation & \boxes \\[0.5em]
+Communication and reliability & \boxes \\[0.5em]
+Supervision effort was in proportion to the outcome & \boxes \\[0.5em]
+\end{tabular}
+
+\vspace{0.8em}
+\newthought{What happens with the results?}\par\vspace{0.3em}
+$\square$~in use\qquad $\square$~follow-up planned\qquad $\square$~not pursued
+
+\vspace{0.5em}
+\newthought{Open to a scientific publication of this work?}\par\vspace{0.3em}
+$\square$~yes\qquad $\square$~yes, in parts\qquad $\square$~no
+
+\vspace{0.5em}
+\newthought{Would you hire this student after graduation?}\par\vspace{0.3em}
+$\square$~yes\qquad $\square$~maybe\qquad $\square$~no
+
+\vspace{0.5em}
+\newthought{Would you host another student from this program?}\par\vspace{0.3em}
+$\square$~yes\qquad $\square$~yes, with changes\qquad $\square$~no
+
+\vspace{0.5em}
+\newthought{Anything else we should know?}
+\lines{2}
+
+\vspace{1em}
+\begin{flushright}
+  \rule{0.5\linewidth}{0.5pt}\\
+  \textit{Date, signature of the company supervisor}
+\end{flushright}
+
+\end{document}

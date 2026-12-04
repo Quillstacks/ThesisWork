@@ -24,6 +24,7 @@ contributions flowing smoothly through review.
 | `1_Artifact/` | Research Proposal template (literature, problem statement) |
 | `2_Artifact/` | Midterm template (overview, proof of concept) |
 | `3_Artifact/` | Submission Ready template (guidelines, checklists) |
+| `SupervisorFeedback/` | One-pager for the company supervisor: handed over at kick-off, returned to the DHBW supervisor after submission |
 | `sharedAssets/` | `tufte.cls` and `meta.tex` shared by `HowToThesis` and `ThesisRoadmap` |
 | `EmailTemplates/` | Boilerplate email drafts |
 
